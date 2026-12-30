@@ -1,9 +1,9 @@
-const {add, subtract, multiply} = require('../sandbox')
+const {add, subtract, multiply} = require('../../sandbox')
 
 describe("should the three operations work", () => {
     
     test("addition test", () => {
-        expect(add(3,5)).toBe(999)
+        expect(add(3,5)).toBe(8)
         expect(add(40,77)).toBe(117)
     })
 
