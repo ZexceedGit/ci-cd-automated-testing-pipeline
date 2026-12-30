@@ -1,4 +1,4 @@
-const {add, subtract, multiply} = require('../sandbox')
+const {add, subtract, multiply} = require('../../sandbox')
 
 describe("should the three operations work", () => {
     
