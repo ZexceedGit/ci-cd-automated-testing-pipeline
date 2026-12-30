@@ -1,4 +1,4 @@
-name: JavaScript Unit Tests
+name: JavaScript Automated Tests
 
 'on':
   push:
@@ -11,7 +11,7 @@ permissions:
 
 jobs:
   test:
-    name: Run Unit Tests
+    name: Run All Tests
     runs-on: ubuntu-latest
 
     steps:
