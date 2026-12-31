@@ -31,6 +31,9 @@ So far, I've set up Jest for unit and integration testing, and Playwright for te
   <a href="https://pages.github.com/">
     <img src="https://img.shields.io/badge/GitHub_Pages-Hosting-222222?logo=githubpages&logoColor=white" alt="GitHub Pages">
   </a>
+  <a href="https://www.docker.com/">
+   <img src="https://img.shields.io/badge/Docker-Containerization-2496ED?logo=docker&logoColor=white" alt="Docker">
+  </a>
 </p>
 
 ## CI/CD Workflow
@@ -42,6 +45,10 @@ It installs the project dependencies, sets up the Playwright browser, and runs `
 If one of the tests fails, the deployment job won't proceed. When everything passes and changes are pushed to `main`, the website can be deployed through GitHub Pages.
 
 [View Workflow Runs](https://github.com/ZexceedGit/ci-cd-exploration/actions)
+
+
+## Docker Exploration
+I also added Docker to this project so I can practice using it and explore other DevOps concepts after learning about CI/CD. I'm still getting familiar with how Docker works and how it can be used alongside the development workflow.
 
 ## Branch Protection
 
